@@ -65,11 +65,12 @@ Open-source spectral lighting simulation tool for circadian lighting analysis. R
 - Source: https://github.com/larkspectral/Lark_Spectral_Lighting
 - Download: https://www.food4rhino.com/en/app/lark-spectral-lighting
 
-### HDRI Calibration Interface v3.1.0
+### LumiLab v5.0.2 (previously HDRI Calibration Tool)
 
-Free, open-source application for merging Low Dynamic Range images into calibrated High Dynamic Range (HDR) luminance maps. Built with Tauri, Next.js, and Rust.
+Free, open-source application for merging Low Dynamic Range images into calibrated High Dynamic Range (HDR) luminance maps, and for viewing them. Runs in the browser and on Windows, macOS, and Linux. Images are processed on your device and never uploaded.
 
-- Source and executables: https://github.com/clopierson/HDRICalibrationTool
+- Web version: https://lumilab.clotildepierson.com/
+- Source and executables: https://github.com/radiantlab/LumiLab
 
 ## Full Publication List
 

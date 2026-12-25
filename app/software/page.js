@@ -37,7 +37,7 @@ const softwareJsonLd = {
     },
     {
       "@type": "SoftwareApplication",
-      name: "LumiLab v5.0.0",
+      name: "LumiLab v5.0.2",
       description:
         "Free, open-source web and desktop applications for merging Low Dynamic Range images and generating and viewing calibrated High Dynamic Range (HDR) luminance maps for daylighting research.",
       url: "https://lumilab.clotildepierson.com/",
@@ -158,11 +158,13 @@ export default function Software() {
             />
           </div>
           <div>
-            <h2 className="mt-2 mb-2 sm:mt-8">LumiLab v5.0.0</h2>
-            <span className="rounded-full border px-2 py-1 text-xs">Tauri</span>{" "}
+            <h2 className="mt-2 mb-2 sm:mt-8">LumiLab v5.0.2</h2>
+            <span className="rounded-full border px-2 py-1 text-xs">Web</span>{" "}
             <span className="rounded-full border px-2 py-1 text-xs">
-              Next.js
-            </span>
+              Windows
+            </span>{" "}
+            <span className="rounded-full border px-2 py-1 text-xs">macOS</span>{" "}
+            <span className="rounded-full border px-2 py-1 text-xs">Linux</span>
             <p>
               LumiLab (prev. HDRI Calibration Tool) was designed to automate and
               facilitate the process of merging multiple Low Dynamic Range (LDR)
@@ -193,7 +195,8 @@ export default function Software() {
                 Radiance
               </a>{" "}
               commands so that people of varying technological experiences can
-              generate their own calibrated HDR images or luminance maps.
+              generate their own calibrated HDR images or luminance maps. Images
+              are processed on your device and never uploaded.
             </p>
             <ul>
               <li>
