@@ -31,11 +31,11 @@ The Daylighting Innovation and Analysis Lab (DIAL) is a first-of-its-kind mobile
 
 ## Key Journal Publications
 
-- Orman A., Safranek S., Pierson C. (2025). Evaluation of spectral light simulation tools for prediction of ipRGC-influenced light responses. Journal of Building Performance Simulation. DOI: 10.1080/19401493.2025.2515123
+- Orman A., Safranek S., Pierson C. (2025). Evaluation of spectral light simulation tools for prediction of ipRGC-influenced light responses. Journal of Building Performance Simulation, 18(7). DOI: 10.1080/19401493.2025.2515123
 - Quek G. et al., Pierson C. (2023). Comparison of questionnaire items for discomfort glare studies. Lighting Research & Technology, 55(7-8). DOI: 10.1177/14771535231203564
 - Pierson C., Aarts M., Andersen M. (2022). Validation of spectral simulation tools for ipRGC-influenced light responses. Journal of Building Performance Simulation, 16(2). DOI: 10.1080/19401493.2022.2125582
 - Wienold J. et al., Pierson C. (2019). Cross-Validation and Robustness of Daylight Glare Metrics. Lighting Research & Technology, 51(7). DOI: 10.1177/1477153519826003
-- Pierson C., Cauwerts C., Bodart M., Wienold J. (2020). Tutorial: Luminance Maps for Daylighting Studies from HDR Photography. LEUKOS, 14(3). DOI: 10.1080/15502724.2019.1684319
+- Pierson C., Cauwerts C., Bodart M., Wienold J. (2020). Tutorial: Luminance Maps for Daylighting Studies from HDR Photography. LEUKOS, 17(2). DOI: 10.1080/15502724.2019.1684319
 
 ## Press
 
